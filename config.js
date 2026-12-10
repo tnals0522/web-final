@@ -4,7 +4,7 @@
 const CONFIG = {
   SITE_NAME: "MUPICK",   // 공용 헤더의 서비스 이름
   MY_ID: "tnals0522",                    // 내 GitHub 아이디(소문자). 내 플러스원 메뉴가 pages/MY_ID/ 로 감
-  PAGES: [ { id: "nope1015", name: "HOVIE" }      // PR로 받아 Merge한 동료 페이지(받은 뒤 내가 한 줄씩 더함)
+  PAGES: [ { id: "nope1015", name: "HOVIE" }, { id: "lunar3827", name: "독서의 즐거움" }    // PR로 받아 Merge한 동료 페이지(받은 뒤 내가 한 줄씩 더함)
     // { id: "kim123", name: "원작 소설 찾기" },
   ]
 };
