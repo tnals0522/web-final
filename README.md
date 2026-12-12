@@ -39,18 +39,8 @@
 
 | 받아 간 사람 아이디 | PR 링크 |
 |---|---|
-| | |
-
-받은 PR(인바운드: 내 사이트 메뉴에 단 동료 페이지)
-
-| 보낸 사람 아이디 | 페이지 이름 | PR 링크 |
-|---|---|---|
-| | | |
-| 받아 간 사람 아이디 | PR 링크 |
-|---|---|
 |binbin-ai|https://tnals0522.github.io/web-final/pages/tnals0522/|
 |lunar3827|https://tnals0522.github.io/web-final/pages/tnals0522/|
-|nope1015|https://tnals0522.github.io/web-final/pages/tnals0522/|
 
 받은 PR(인바운드: 내 사이트 메뉴에 단 동료 페이지)
 
@@ -58,7 +48,7 @@
 |---|---|---|
 |binbin-ai|개봉일에 어떤 사건이?|https://binbin-ai.github.io/web-final/pages/binbin-ai/|
 |lunar3827|독서의 즐거움|https://lunar3827.github.io/web-final/pages/Lunar3827/|
-|nope1015|HOVIE|https://nope1015.github.io/web-final/pages/nope1015/|
+
 ## 첫 사용자 의견과 고친 것
 - 받은 의견 3줄 :
 - 고친 것 1개 :
