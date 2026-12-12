@@ -1,0 +1,89 @@
+/* style.css : 이 플러스원 페이지만의 모양(../../common.css 다음에 읽혀 덮어씀).
+   공용 파일(common.css)과 다른 폴더의 파일은 고치지 않습니다. */
+
+/* 1. 기존 #result의 큰 흰색 박스 스타일을 지우고, 보드처럼 카드 격자(grid)로 전환 */
+#result {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+/* 2. 각 기사를 보드 페이지와 비슷한 흰색 둥근 카드로 구성 */
+#result .card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+#result .card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+}
+
+/* 3. 카드 내부 세로 정렬 (원문 링크를 맨 아래에 나란히 맞추기 위함) */
+#result .info {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  gap: 8px;
+}
+
+/* 소제목 */
+#result .subtitle {
+  margin: 0;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #4f46e5;
+}
+
+/* 기사 제목 */
+#result .card h2 {
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.4;
+  color: #111827;
+}
+
+/* 언론사 | 날짜 | 기자 */
+#result .meta {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+/* 기사 요약 */
+#result .summary {
+  margin: 4px 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #374151;
+}
+
+/* 키워드 */
+#result .keywords {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #6b7280;
+  line-height: 1.4;
+}
+
+/* 원문 기사 보기 링크를 카드 맨 아래 버튼처럼 정리 */
+#result .card a {
+  margin-top: auto;
+  padding-top: 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #2563eb;
+  text-decoration: none;
+}
+
+#result .card a:hover {
+  text-decoration: underline;
+}
